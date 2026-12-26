@@ -15,7 +15,7 @@ Former senior motion designer (Red Dot laureate) and VFX tech lead (MPC London),
 
 #### Writing
 
-- [Move 37, in 4 lines of HLSL](https://lewiso.com/writing/move-37-in-4-lines-of-hlsl)
+- [Move 37 in 4 lines of HLSL](https://lewiso.com/writing/move-37-in-4-lines-of-hlsl)
 - [How I fit a 120fps WebRTC remote desktop into 455 KB](https://lewiso.com/writing/webrtc-remote-desktop-in-455kb)
 - [Why remote desktop FPS counters lie, and how I tested 9 apps at 240 ms RTT](https://lewiso.com/writing/black-box-remote-desktop-benchmark)
 - [Why I Built a Browser Remote Desktop Over Tailscale](https://lewiso.com/writing/why-i-built-tailremote)
